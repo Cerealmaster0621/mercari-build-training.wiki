@@ -13,3 +13,8 @@ Docker uses a Container Deployment technology that is one step more developed fr
 ### Volume
 ![docker volume-container](https://miro.medium.com/v2/resize:fit:1200/1*xONk464vW-xNYxzE_HsSkw.png)
 
+
+# Step 6 - CI/CD
+
+## GitHub Action
+
